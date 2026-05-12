@@ -8,7 +8,7 @@
 
 [JA](README.md) | [EN](README.en.md)
 
-ROS 2 package for 3D perception that projects 2D object detections into 3D space using depth images and camera information. It uses the custom message package `masa_interfaces` for both input and output.
+ROS 2 package for 3D perception that projects 2D object detections into 3D space using depth images and camera information.
 
 ## Requirements
 
