@@ -1,0 +1,9 @@
+perception_3d:
+  ros__parameters:
+    display_params: true
+    target_frame: "camera_link"
+    enable_id: true
+    search_radius: 5
+
+    depth_topic: "/camera/camera/aligned_depth_to_color/image_raw"
+    camera_info_topic: "/camera/camera/color/camera_info"
